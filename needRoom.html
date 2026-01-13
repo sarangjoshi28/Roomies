@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Advertisement</title>
+    <link rel="stylesheet" href="needRoom.css">
+    
+</head>
+<body>
+
+    <form action="needRoom.php" onsubmit="return validateForm()" method="post" enctype="multipart/form-data">
+        <h1>Post Your Room Ad</h1>
+
+        <label for="address">Address</label>
+        <input type="text" id="address" name="address" placeholder="Enter full address" required>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="4" placeholder="Describe the place" required></textarea>
+
+        <label for="gender_pref">Gender Preference</label>
+        <select id="gender_pref" name="gender_pref" required>
+            <option value="">Select Preference</option>
+            <option value="Male">👦 Male</option>
+            <option value="Female">👧 Female</option>
+            <option value="Any">🌟 Any</option>
+        </select>
+
+        <label for="religion_pref">Religion Preference</label>
+        <input type="text" id="religion_pref" name="religion_pref" placeholder="Enter religion preference">
+
+        <label for="image">Upload Image</label>
+        <input type="file" id="image" name="image" accept="image/*" required>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>

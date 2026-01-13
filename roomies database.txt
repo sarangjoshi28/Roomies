@@ -1,0 +1,64 @@
+sign in information:-
+create table signIn(name varchar(255),
+email varchar(255) primary key,
+password varchar(255));
+
+create table profile(email varchar(255),
+mobno varchar(255),
+age varchar(255), 
+gender varchar(255),
+religion varchar(255),
+cast varchar(255),
+trade varchar(255),
+year YEAR,
+foreign key(email) references signIn(email));
+
+CREATE TABLE ads (
+    
+    id int auto_increment primary key,
+    email VARCHAR(255),
+    address VARCHAR(255) ,
+    roommates int ,
+    description text,
+    gender_pref varchar(20) ,
+    religion_pref varchar(50) ,
+    rent float,
+    image varchar(255),
+    foreign key(email) references signIn(email)
+);
+
+create table needRoom (
+    id int auto_increment primary key,
+    email VARCHAR(255),
+    address VARCHAR(255) ,
+    description text,
+    gender_pref varchar(20) ,
+    religion_pref varchar(50) ,
+    image varchar(255),
+    foreign key(email) references signIn(email)
+);
+
+CREATE TABLE apply (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255),
+    appEmail VARCHAR(255) primary key,
+    ad_id INT,  -- Link to the ad (either available room or need room)
+    FOREIGN KEY (email) REFERENCES signIn(email), 
+    FOREIGN KEY (ad_id) REFERENCES ads(id)  -- Assuming ads table is used to store ad data
+);
+
+
+name  
+email
+mob no
+age
+gender
+religion
+cast
+trade
+year
+
+
+
+
+

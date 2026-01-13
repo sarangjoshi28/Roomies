@@ -1,0 +1,296 @@
+/* Reset and basic setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    
+    min-height: 100vh;
+}
+
+/* Header styling */
+#header {
+    background-color: #074472;
+    padding: 10px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    font-size: 40px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #c8d6e5;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    display: block;
+    width: 0%;
+    height: 2px;
+    background: #ffffff;
+    transition: width 0.3s;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Auth buttons */
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.auth-buttons .sign-in,
+.auth-buttons .log-in {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.auth-buttons .sign-in:hover,
+.auth-buttons .log-in:hover {
+    background-color: #444;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav a {
+        padding: 5px 0;
+    }
+
+    .auth-buttons {
+        align-self: flex-end;
+    }
+}
+
+#div2{
+    width: 100%;
+    background: linear-gradient(to right, #1e272e, #0a3d62);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.data{
+
+    text-align: center;
+
+    color: white;
+
+}
+
+#heading{
+    font-size: 45px;
+    margin-top: 40px;
+}
+#p1{
+    max-width: 600px;
+    font-size: 19.5px;
+    margin-top: 20px;
+    margin-bottom:40px ;
+}
+
+.div3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.div4{
+    text-align: center;
+    margin-left: 25px;
+    margin-right: 25px;
+    background-color: #dff6ff;
+    width: 28%;
+    border-radius: 15px;
+}
+
+.emoji{
+    font-size: 40px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.heading1{
+    font-size: 20px;
+    
+}
+
+.why1{
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+#how {
+    background: #f8f9fa;
+    margin-top: 50px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+#how h1 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #074472;
+}
+
+.div5 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.div6 {
+    text-align: center;
+    background-color: white;
+    padding: 30px 20px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.div6:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.div6 .emoji {
+    background-color: #074472;
+    color: white;
+    font-size: 24px;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.heading1 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.why1 {
+    font-size: 16px;
+    color: #666;
+}
+
+
+#cta {
+    background-color: #02203c;
+    color: #ffffff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+#cta h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#cta p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.cta-button {
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+
+#footer {
+    background-color: black;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-logo {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.footer-logo span {
+    color: #c8d6e5;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: #d1d8e0;
+}
